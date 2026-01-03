@@ -34,7 +34,7 @@ public class UserService {
             }
 
 
-                Role userRole = roleRepo.findAllByName("ROLE_USER").orElseThrow(() -> new RuntimeException("ROLE_USER not found"));
+                Role userRole = roleRepo.findAllByName("ROLE_ROLE").orElseThrow(() -> new RuntimeException("ROLE_ROLE not found"));
 
                 User user=new User();
                 user.setUsername(username);

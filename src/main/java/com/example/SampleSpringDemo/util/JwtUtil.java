@@ -19,7 +19,7 @@ import static java.security.KeyRep.Type.SECRET;
 
 @Component
 public class JwtUtil {
-//    private final SecretKey Key = Keys.hmacShaKeyFor(SECRET.getBytes(StandardCharsets.UTF_8));
+
     private String SECRET = "your-32-character-minimum-secret-key-here";
 
     private SecretKey getSigningKey() {

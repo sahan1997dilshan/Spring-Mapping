@@ -1,16 +1,15 @@
 package com.example.SampleSpringDemo.model;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 import java.util.Set;
 
 @Entity(name = "roles")
 @NoArgsConstructor
 @AllArgsConstructor
-@Data
+@Getter
+@Setter
 public class Role {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -21,4 +20,5 @@ public class Role {
 
     @ManyToMany(mappedBy = "roles")
     private Set<User> users;
+
 }
